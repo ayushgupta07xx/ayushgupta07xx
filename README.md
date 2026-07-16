@@ -126,8 +126,8 @@ Creator-economy intelligence for Indian YouTube. XGBoost engagement-fraud detect
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=ayushgupta07xx&show_icons=true&hide_border=true&bg_color=0a0a0c&title_color=e5484d&icon_color=e5484d&text_color=9ea7b3&ring_color=e5484d&count_private=true&include_all_commits=true" alt="GitHub stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ayushgupta07xx&layout=compact&hide_border=true&bg_color=0a0a0c&title_color=e5484d&text_color=9ea7b3&langs_count=8" alt="Top languages"/>
+<img height="170" src="https://github-readme-stats-tan-one-73.vercel.app/api?username=ayushgupta07xx&show_icons=true&hide_border=true&bg_color=0a0a0c&title_color=e5484d&icon_color=e5484d&text_color=9ea7b3&ring_color=e5484d&count_private=true&include_all_commits=true" alt="GitHub stats"/>
+<img height="170" src="https://github-readme-stats-tan-one-73.vercel.app/api/top-langs/?username=ayushgupta07xx&layout=compact&hide_border=true&bg_color=0a0a0c&title_color=e5484d&text_color=9ea7b3&langs_count=8" alt="Top languages"/>
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=ayushgupta07xx&bg_color=0a0a0c&color=9ea7b3&line=e5484d&point=f0f3f6&area=true&area_color=e5484d&hide_border=true" width="94%" alt="Contribution graph"/>
 
